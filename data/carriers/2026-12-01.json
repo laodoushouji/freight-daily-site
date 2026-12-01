@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-01",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "美东",
+      "effective": "27 Nov 2026",
+      "detail": "Service enhancement: Southeast Asia to Western Australia"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "其他",
+      "effective": "30 Nov 2026",
+      "detail": "Operational Cost Imports (OCI) for the scope: World Excluding United Arab Emirates to Gambia"
+    }
+  ]
+}
