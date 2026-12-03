@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-03",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "2 Dec 2026",
+      "detail": "Vessel Name Changes on the MECL Service"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "东南亚",
+      "effective": "2 Dec 2026",
+      "detail": "Implementation of Peak Season Surcharge (PSS) for F3W trade"
+    }
+  ]
+}
