@@ -1,6 +1,6 @@
 {
   "name": "freight-daily",
   "assets": {
-    "directory": "."
+    "directory": ".esa_staging"
   }
 }
