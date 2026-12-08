@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "4 Dec 2026",
+      "detail": "Strengthening Connectivity Between India and Saudi Arabia"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "其他",
+      "effective": "7 Dec 2026",
+      "detail": "Announcement of LCL Local Charges in Japan"
+    }
+  ]
+}
