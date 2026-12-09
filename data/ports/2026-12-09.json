@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-09",
+  "ports": [
+    {
+      "port": "宁波",
+      "status": "运行正常",
+      "wait_days": "3-5",
+      "alert": false,
+      "reason": "",
+      "source": "",
+      "source_url": "",
+      "alternative": "",
+      "detail": "外部数据源不可用，使用默认数据"
+    },
+    {
+      "port": "上海",
+      "status": "运行正常",
+      "wait_days": "2-4",
+      "alert": false,
+      "reason": "",
+      "source": "rss",
+      "source_url": "https://www.freightwaves.com/feed",
+      "alternative": "",
+      "detail": ""
+    },
+    {
+      "port": "洛杉矶",
+      "status": "⚠️ 劳资风险（罢工授权）",
+      "wait_days": "1-3",
+      "alert": true,
+      "reason": "罢工授权",
+      "source": "rss",
+      "source_url": "https://www.freightwaves.com/feed",
+      "alternative": "长滩/奥克兰（内支线加$200-350/40HQ）；美西货主建议将12月中旬后提货的货物预留3-5天缓冲",
+      "detail": "2026年10月底，LA/LB六个码头约250名ILWU Local 26 watchmen（保安工会）投票授权罢工，劳资谈判仍在进行；截至12月9日无停摆确认，但存在突发罢工风险"
+    },
+    {
+      "port": "鹿特丹",
+      "status": "运行正常",
+      "wait_days": "1-2",
+      "alert": false,
+      "reason": "",
+      "source": "port_website",
+      "source_url": "https://www.portofrotterdam.com/",
+      "alternative": "",
+      "detail": ""
+    },
+    {
+      "port": "巴生",
+      "status": "运行正常",
+      "wait_days": "2-3",
+      "alert": false,
+      "reason": "",
+      "source": "",
+      "source_url": "",
+      "alternative": "",
+      "detail": "外部数据源不可用，使用默认数据"
+    },
+    {
+      "port": "新加坡",
+      "status": "运行正常",
+      "wait_days": "1-2",
+      "alert": false,
+      "reason": "",
+      "source": "port_website",
+      "source_url": "https://www.mpa.gov.sg/",
+      "alternative": "",
+      "detail": ""
+    }
+  ]
+}

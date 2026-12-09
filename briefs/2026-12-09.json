@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-09",
+  "date_display": "2026年12月09日",
+  "rate_snapshot": [
+    {
+      "route": "欧线",
+      "direction": "→",
+      "note": "持平，当前 $2,700/40HQ"
+    },
+    {
+      "route": "美西",
+      "direction": "→",
+      "note": "持平，当前 $1,950/40HQ"
+    },
+    {
+      "route": "美东",
+      "direction": "→",
+      "note": "持平，当前 $3,200/40HQ"
+    },
+    {
+      "route": "东南亚",
+      "direction": "→",
+      "note": "持平，当前 $450/20GP"
+    },
+    {
+      "route": "中东",
+      "direction": "→",
+      "note": "持平，当前 $3,850/20GP"
+    }
+  ],
+  "carrier_updates": [
+    "Maersk：欧线费用调整，8 Dec 2026起 — Sohar Port Empty Container Return Update（金额请向船司核实）",
+    "Maersk：其他费用调整，7 Dec 2026起 — Announcement of LCL Local Charges in Jap（金额请向船司核实）"
+  ],
+  "port_alerts": [
+    "宁波：运行正常（等泊 3-5） 外部数据源不可用，使用默认数据",
+    "上海：运行正常（等泊 2-4）",
+    "洛杉矶：⚠️ | 原因：罢工授权 | 等泊 1-3 天 | 替代：长滩/奥克兰（内支线加$200-350/40HQ）；美西货主建议将12月中旬后提货的货物预留3-5天缓冲 | 来源：rss | 2026年10月底，LA/LB六个码头约250名ILWU Local 26 watchmen（保安工会）投票授权罢工，劳资谈判仍在进行；截至12月9日无停摆确认，但存在突发罢工风险",
+    "鹿特丹：运行正常（等泊 1-2）",
+    "巴生：运行正常（等泊 2-3） 外部数据源不可用，使用默认数据",
+    "新加坡：运行正常（等泊 1-2）"
+  ],
+  "action_summary": [
+    "Maersk 欧线费用调整 8 Dec 2026起，金额未披露 — 先向Maersk销售索取公告原文核实金额与适用范围，再对外报价",
+    "Maersk 其他费用调整 7 Dec 2026起，金额未披露 — 先向Maersk销售索取公告原文核实金额与适用范围，再对外报价",
+    "洛杉矶因罢工授权等泊1-3天 → 长滩/奥克兰（内支线加$200-350/40HQ）；美西货主建议将12月中旬后提货的货物预留3-5天缓冲"
+  ],
+  "meta": {
+    "rates_updated": true,
+    "carriers_count": 2,
+    "ports_alert_count": 1
+  }
+}
