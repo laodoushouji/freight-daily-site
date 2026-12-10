@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "8 Dec 2026",
+      "detail": "Australia Holiday Season – Terminal and Depot Operating Hours 2026-2027"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "9 Dec 2026",
+      "detail": "Maersk Less-than-Container Load (LCL) Surcharge Information 2026 Peak Season Surcharge (PSS) – Indian Subcontinent to USA and Canada East Coast & Gulf"
+    }
+  ]
+}
