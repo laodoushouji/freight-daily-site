@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-11",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "9 Dec 2026",
+      "detail": "Australia Holiday Season – Terminal and Depot Operating Hours 2026-2027"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "其他",
+      "effective": "10 Dec 2026",
+      "detail": "Fuel Surcharge update in Cyprus"
+    }
+  ]
+}
