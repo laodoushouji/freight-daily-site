@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "9 Dec 2026",
+      "detail": "Rail Service Disruption in Serbia"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "11 Dec 2026",
+      "detail": "Emissions Surcharge (EMS/ESS) for LCL shipments"
+    }
+  ]
+}
