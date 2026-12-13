@@ -5,6 +5,21 @@
     <link>https://freight-daily-site.vercel.app</link>
     <description>运价风向·船司动态·港口预警·操作建议</description>
     <item>
+      <title>欧线运价跌至2800美元 2026年12月货代锁价窗口分析</title>
+      <link>https://freight-daily-site.vercel.app/articles/20261213-1-航运rate_change2026年12.html</link>
+      <pubDate>2026-12-13</pubDate>
+    </item>
+    <item>
+      <title>中东航线运价1100美元 2026年12月货代出货建议</title>
+      <link>https://freight-daily-site.vercel.app/articles/20261213-2-航运rate_change2026年12.html</link>
+      <pubDate>2026-12-13</pubDate>
+    </item>
+    <item>
+      <title>马士基欧线两连发费用调整 2026年12月货代应对指南</title>
+      <link>https://freight-daily-site.vercel.app/articles/20261213-3-航运carrier_news2026年1.html</link>
+      <pubDate>2026-12-13</pubDate>
+    </item>
+    <item>
       <title>Maersk欧线附加费2026年12月9日生效：塞尔维亚铁路中断，货代报价前必做3件事</title>
       <link>https://freight-daily-site.vercel.app/articles/20261212-1-航运carrier_news2026年1.html</link>
       <pubDate>2026-12-12</pubDate>
@@ -38,21 +53,6 @@
       <title>航运carrier_news2026年12月：货代影响与建议</title>
       <link>https://freight-daily-site.vercel.app/articles/20261210-3-航运carrier_news2026年1.html</link>
       <pubDate>2026-12-10</pubDate>
-    </item>
-    <item>
-      <title>港口异常12月：2026年货代应对方案</title>
-      <link>https://freight-daily-site.vercel.app/articles/20261209-1-港口异常12月：2026年货代应对方案.html</link>
-      <pubDate>2026-12-09</pubDate>
-    </item>
-    <item>
-      <title>航运carrier_news2026年12月：货代影响与建议</title>
-      <link>https://freight-daily-site.vercel.app/articles/20261209-2-航运carrier_news2026年1.html</link>
-      <pubDate>2026-12-09</pubDate>
-    </item>
-    <item>
-      <title>航运carrier_news2026年12月：货代影响与建议</title>
-      <link>https://freight-daily-site.vercel.app/articles/20261209-3-航运carrier_news2026年1.html</link>
-      <pubDate>2026-12-09</pubDate>
     </item>
   </channel>
 </rss>
