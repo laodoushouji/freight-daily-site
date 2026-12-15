@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "9 Dec 2026",
+      "detail": "Ghana Port Release Process | Important Operational Update"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "14 Dec 2026",
+      "detail": "Egyptian Government fuel price increase"
+    }
+  ]
+}
