@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-22",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "10 Dec 2026",
+      "detail": "Increase in Terminal Handling Service – Destination (DHC)– World to Brazil"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "美西",
+      "effective": "21 Dec 2026",
+      "detail": "Change to Emergency Contingency Surcharge    Indian Sub Continent to West Coast Latin America (B1S)"
+    }
+  ]
+}
