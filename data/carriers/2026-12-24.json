@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-24",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "10 Dec 2026",
+      "detail": "Maersk Operations through Strait of Hormuz"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "东南亚",
+      "effective": "23 Dec 2026",
+      "detail": "Container Preparation – Other (CPP) for the Scope: World to Algeciras, ES, Barcelona, ES, Valencia, ES"
+    }
+  ]
+}
