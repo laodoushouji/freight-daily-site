@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-25",
+  "date_display": "2026年12月25日",
+  "rate_snapshot": [
+    {
+      "route": "暂无数据",
+      "direction": "→",
+      "note": "数据源暂未更新，请稍后查看"
+    }
+  ],
+  "carrier_updates": [
+    "暂无船司公告更新"
+  ],
+  "port_alerts": [
+    "暂无港口动态数据"
+  ],
+  "action_summary": [
+    "今日无明显风险信号，按正常节奏操作即可"
+  ],
+  "meta": {
+    "rates_updated": false,
+    "carriers_count": 0,
+    "ports_alert_count": 0
+  }
+}
