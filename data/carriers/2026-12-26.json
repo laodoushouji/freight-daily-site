@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "carrier": "CMA CGM",
+      "type": "附加费",
+      "route": "东南亚",
+      "detail": "PCS Asia to Buenaventura, Colombia"
+    },
+    {
+      "carrier": "CMA CGM",
+      "type": "附加费",
+      "route": "其他",
+      "detail": "PCS to Monrovia, Liberia"
+    },
+    {
+      "carrier": "CMA CGM",
+      "type": "附加费",
+      "route": "非洲",
+      "detail": "PSS - From China to West Africa"
+    },
+    {
+      "carrier": "CMA CGM",
+      "type": "附加费",
+      "route": "美东",
+      "detail": "Rate Announcement - From India & Pakistan to East Coast South America"
+    },
+    {
+      "carrier": "CMA CGM",
+      "type": "附加费",
+      "route": "美东",
+      "detail": "PSS - From Türkiye, Greece & Black Sea to US East Coast"
+    },
+    {
+      "carrier": "CMA CGM",
+      "type": "附加费",
+      "route": "南美",
+      "detail": "FAK Rates - From the Indian Subcontinent to Latin America"
+    }
+  ]
+}
