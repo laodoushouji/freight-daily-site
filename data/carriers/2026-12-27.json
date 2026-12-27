@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-27",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "GRI",
+      "route": "欧线",
+      "effective": "10 Dec 2026",
+      "detail": "Maersk Operations through Strait of Hormuz"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "GRI",
+      "route": "欧线",
+      "effective": "24 Dec 2026",
+      "detail": "Peak Season Surcharge (PSS)   East Coast South America to North Europe, Central & Eastern Europe, East & West Mediterranean, Scandinavia, Baltics and Black Sea"
+    }
+  ]
+}
