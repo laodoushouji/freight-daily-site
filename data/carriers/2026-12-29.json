@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "空班",
+      "route": "欧线",
+      "effective": "10 Dec 2026",
+      "detail": "Post-Lunar New Year Blank Sailings Asia Shuttle Services"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "欧线",
+      "effective": "28 Dec 2026",
+      "detail": "Container Protect Essential (CP1) Rate Adjustment"
+    }
+  ]
+}
