@@ -1,0 +1,19 @@
+{
+  "date": "2027-01-01",
+  "items": [
+    {
+      "carrier": "Maersk",
+      "type": "空班",
+      "route": "欧线",
+      "effective": "10 Dec 2026",
+      "detail": "Qilin Service Blanking – JPO Aquarius 701S/703N Asia - Oceania Network"
+    },
+    {
+      "carrier": "Maersk",
+      "type": "附加费",
+      "route": "东南亚",
+      "effective": "31 Dec 2026",
+      "detail": "PEAK SEASON SURCHARGE (PSS) REDUCTION India, Pakistan, Bangladesh and Middle East to East Africa | 40' Dry containers"
+    }
+  ]
+}
